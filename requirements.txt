@@ -1,0 +1,8 @@
+﻿PyMuPDF
+sentence-transformers>=2.2.0
+chromadb>=0.3.28
+tqdm
+requests
+google-genai
+transformers>=4.30.0
+torch
